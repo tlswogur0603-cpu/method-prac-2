@@ -5,3 +5,8 @@ class 은행계좌:
 
     def 잔액확인(self):
         print(f"{self.주인}님의 현재 잔액은 {self.잔액}원 입니다.")
+
+    def 입금(self, 금액):
+        self.잔액 += 금액
+        print(f"{금액}원이 입금되었습니다. (현재 잔액: {self.잔액}원)")
+        
